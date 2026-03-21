@@ -1,2 +1,3 @@
-# open-e-learning-clt4
-Automated issue comment bot repository
+# Open E Learning Clt4
+
+Automated issue comment bot repository.
